@@ -1,0 +1,11 @@
+{
+  "name": "purupuru-purin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 serve.py",
+    "test": "node --test test/physics.test.mjs"
+  }
+}

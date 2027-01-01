@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'self'">
+<meta name="theme-color" content="#b93a2f">
+<title>ぷるぷるプリン</title>
+<meta name="description" content="ふって、つまんで、ひっぱって遊ぶ、ぷるぷるのプリン。A wobbly pudding toy for your browser.">
+<link rel="canonical" href="https://shurior.github.io/purupuru-purin/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shurior.github.io/purupuru-purin/">
+<meta property="og:title" content="ぷるぷるプリン">
+<meta property="og:description" content="ふって、つまんで、ひっぱって遊ぶ、ぷるぷるのプリン。コードも公開中。">
+<meta property="og:image" content="https://shurior.github.io/purupuru-purin/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<canvas id="stage" aria-label="Two puddings on a plate"></canvas>
+<div id="pops" aria-hidden="true"></div>
+<header>
+  <h1 data-t="title">ぷるぷるプリン</h1>
+  <dl>
+    <div><dd id="wobbles">0</dd><dt data-t="wobbles">ぷる</dt></div>
+    <div><dd id="hits">0</dd><dt data-t="hits">ごっつん</dt></div>
+  </dl>
+</header>
+<footer>
+  <p id="hint" role="status"></p>
+  <button id="motion" class="key main" hidden data-t="motion">スマホをふって遊ぶ</button>
+  <div class="row">
+    <fieldset role="radiogroup">
+      <legend data-t="looks">あじ</legend>
+      <label class="key"><input type="radio" name="look" value="purin" checked autocomplete="off"><span data-t="purin">プリン</span></label>
+      <label class="key"><input type="radio" name="look" value="coffee" autocomplete="off"><span data-t="coffee">コーヒーゼリー</span></label>
+      <label class="key"><input type="radio" name="look" value="slime" autocomplete="off"><span data-t="slime">スライム</span></label>
+    </fieldset>
+    <div class="tools">
+      <button id="sound" class="key" aria-pressed="false" data-t="sound">音</button>
+      <button id="share" class="key main" data-t="share">シェア</button>
+    </div>
+  </div>
+</footer>
+<dialog id="card" aria-labelledby="card-title">
+  <h2 id="card-title" data-t="shareTitle">できあがり</h2>
+  <img id="card-image" alt="" width="1200" height="900">
+  <div class="actions">
+    <button id="send" class="key main" data-t="send">画像をシェア</button>
+    <a id="save" class="key" download="purupuru-purin.png" data-t="save">画像を保存</a>
+    <a id="post" class="key" target="_blank" rel="noopener" data-t="post">Xに投稿</a>
+  </div>
+  <p data-t="postHint">Xの投稿画面には、保存した画像をつけてください。</p>
+  <form method="dialog"><button class="plain" data-t="close">とじる</button></form>
+</dialog>
+</body>
+</html>
