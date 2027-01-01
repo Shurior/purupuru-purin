@@ -19,7 +19,7 @@ dt { font-size: .95rem; }
 footer { bottom: 0; padding: 0 1rem calc(env(safe-area-inset-bottom) + 1.25rem); display: grid; justify-items: center; gap: .9rem; }
 #hint { transition: opacity .5s; } #hint.gone { opacity: 0; }
 .row { display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem 1.75rem; }
-fieldset { border: 0; padding: 0; min-width: 0; display: flex; gap: .5rem; }
+fieldset { border: 0; padding: 0; min-width: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
 legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .tools { display: flex; gap: .5rem; }
 
